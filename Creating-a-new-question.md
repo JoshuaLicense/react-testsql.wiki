@@ -1,5 +1,8 @@
-## Creating a question
-> Question building is separated and retrieved from a `.js` file using `fetch()` returning an array of question objects. The questions are built on `ComponentDidMount()` **if they are not already built**.
+# Creating a question
+> Question building is separated and retrieved from a `.js` file using a dynamic `import()` returning an array of question objects. The questions are built on `ComponentDidMount()` **if they are not already built** (stored in `localStorage`).
+
+## Question array object structure
+> How a typical question object will look like.
 
 #### Code
 ```javascript
@@ -42,3 +45,12 @@
 ```sql 
 SELECT `name` FROM `orders`;
 ```
+
+## Question Helper functions
+> The various functions you can use in the question object's `func()` to help build question placeholders.
+
+### `getTables`
+### `getColumns`
+### `getRows`
+
+
