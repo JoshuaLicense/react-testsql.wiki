@@ -14,3 +14,14 @@ Start the server or the client of the application separately.
 
 ### `yarn test`
 Runs all the tests on the application.
+
+### `yarn build`
+This will build the front-end (`client`) files. Creating production ready static files.
+
+### `yarn clean` and `yarn move`
+Helper functions used in `yarn build`.
+
+Will clean (remove) the `server/build` directory, and move the `client/build` to `server/build`, _respectively_.
+
+### `yarn deploy`
+The full process to deploy the latest version of the application (default setup to deploy to **openode**).
